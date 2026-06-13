@@ -3,431 +3,491 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NotionKit UMKM — 20 Template Notion untuk Bisnis</title>
+<title>NotionKit UMKM — Isi Lengkap 20 Template Notion</title>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--primary:#6366F1;--primary-dark:#4F46E5;--accent:#F59E0B;--dark:#0F172A;--text:#334155;--text-light:#64748B;--bg:#F8FAFC;--white:#FFFFFF}
+:root{--primary:#6366F1;--primary-dark:#4F46E5;--accent:#F59E0B;--dark:#0F172A;--text:#334155;--text-light:#64748B;--bg:#F8FAFC;--white:#FFFFFF;--code:#1E293B}
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Plus Jakarta Sans','Inter',-apple-system,sans-serif;color:var(--text);background:var(--white);line-height:1.8}
-.container{max-width:800px;margin:0 auto;padding:40px 24px}
-h1{font-family:'Inter',sans-serif;font-size:32px;font-weight:800;color:var(--dark);margin-bottom:8px;line-height:1.2}
-h2{font-family:'Inter',sans-serif;font-size:22px;font-weight:700;color:var(--dark);margin-top:40px;margin-bottom:12px;border-bottom:2px solid var(--primary);padding-bottom:8px}
-h3{font-family:'Inter',sans-serif;font-size:17px;font-weight:700;color:var(--primary-dark);margin-top:24px;margin-bottom:8px}
-.subtitle{font-size:16px;color:var(--text-light);margin-bottom:32px}
-p{margin-bottom:12px;font-size:15px}
-ul{margin-bottom:16px;padding-left:20px}
-li{margin-bottom:6px;font-size:15px}
-.toc{background:var(--bg);border-radius:12px;padding:24px;margin:24px 0;border:1px solid rgba(99,102,241,0.1)}
-.toc h2{margin-top:0;border:none;font-size:18px}
+.container{max-width:860px;margin:0 auto;padding:40px 24px}
+h1{font-family:'Inter',sans-serif;font-size:30px;font-weight:800;color:var(--dark);margin-bottom:6px;line-height:1.2}
+h2{font-family:'Inter',sans-serif;font-size:22px;font-weight:700;color:var(--dark);margin-top:44px;margin-bottom:12px;border-bottom:3px solid var(--primary);padding-bottom:8px}
+h3{font-family:'Inter',sans-serif;font-size:17px;font-weight:700;color:var(--primary-dark);margin-top:28px;margin-bottom:8px}
+h4{font-family:'Inter',sans-serif;font-size:15px;font-weight:700;color:var(--dark);margin-top:20px;margin-bottom:6px}
+.subtitle{font-size:15px;color:var(--text-light);margin-bottom:28px}
+p{margin-bottom:10px;font-size:15px}
+ul,ol{margin-bottom:14px;padding-left:22px}
+li{margin-bottom:5px;font-size:15px}
+.toc{background:var(--bg);border-radius:14px;padding:24px;margin:24px 0;border:2px solid rgba(99,102,241,0.1)}
+.toc h2{margin-top:0;border:none;font-size:18px;padding-bottom:0}
 .toc ol{padding-left:20px}
 .toc li{margin-bottom:4px;font-size:14px}
-.toc a{color:var(--primary);text-decoration:none}
+.toc a{color:var(--primary);text-decoration:none;font-weight:500}
 .toc a:hover{text-decoration:underline}
-.template-card{background:var(--bg);border-radius:12px;padding:20px;margin-bottom:16px;border-left:4px solid var(--primary)}
-.template-card h3{margin-top:0;font-size:16px}
+.template-card{background:var(--bg);border-radius:14px;padding:24px;margin-bottom:20px;border-left:5px solid var(--primary)}
+.template-card h3{margin-top:0;font-size:17px}
 .template-card p{font-size:14px;color:var(--text-light);margin-bottom:8px}
-.template-card ul{margin-bottom:0}
-.template-card li{font-size:14px}
-.bonus-box{background:linear-gradient(135deg,#FEF3C7,#FDE68A);border-radius:16px;padding:28px;margin:32px 0;text-align:center}
-.bonus-box h2{margin-top:0;border:none;color:var(--dark)}
-.bonus-box p{color:var(--text)}
-.step{background:var(--white);border-radius:10px;padding:16px;margin-bottom:12px;border:1px solid rgba(0,0,0,0.06);display:flex;gap:12px;align-items:flex-start}
-.step-num{width:32px;height:32px;border-radius:8px;background:var(--primary);color:white;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:14px}
+th,td{padding:10px 12px;text-align:left;border:1px solid #E2E8F0}
+th{background:var(--primary);color:white;font-weight:600}
+tr:nth-child(even){background:#F8FAFC}
+tr:hover{background:#EEF2FF}
+.formula{background:var(--code);color:#E2E8F0;padding:12px 16px;border-radius:8px;font-family:'Courier New',monospace;font-size:13px;margin:12px 0;overflow-x:auto;line-height:1.6}
+.view-list{background:#EEF2FF;border-radius:8px;padding:14px 18px;margin:12px 0}
+.view-list li{font-size:13px;margin-bottom:3px}
+.step{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px}
+.step-num{width:30px;height:30px;border-radius:8px;background:var(--primary);color:white;font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
 .step p{margin-bottom:0;font-size:14px}
-.warning{background:#FEF2F2;border:1px solid #FECACA;border-radius:10px;padding:16px;margin:16px 0;font-size:14px;color:#991B1B}
-.tip{background:#F0FDF4;border:1px solid #BBF7D0;border-radius:10px;padding:16px;margin:16px 0;font-size:14px;color:#166534}
-@media print{
-  .toc{break-inside:avoid}
-  .template-card{break-inside:avoid}
-  h2{break-after:avoid}
-}
+.tip{background:#F0FDF4;border:1px solid #BBF7D0;border-radius:10px;padding:14px 18px;margin:14px 0;font-size:14px;color:#166534}
+.warning{background:#FEF2F2;border:1px solid #FECACA;border-radius:10px;padding:14px 18px;margin:14px 0;font-size:14px;color:#991B1B}
+.bonus-box{background:linear-gradient(135deg,#FEF3C7,#FDE68A);border-radius:16px;padding:28px;margin:32px 0}
+.bonus-box h2{margin-top:0;border:none;color:var(--dark);padding-bottom:0}
+.bonus-box p{color:var(--text)}
+.category-tag{display:inline-block;background:rgba(99,102,241,0.1);color:var(--primary);padding:2px 10px;border-radius:100px;font-size:11px;font-weight:600;margin-bottom:8px}
+@media print{.toc{break-inside:avoid}.template-card{break-inside:avoid}h2{break-after:avoid}}
 </style>
 </head>
 <body>
 <div class="container">
 
-<h1>📋 NotionKit UMKM</h1>
-<p class="subtitle">20 Template Notion untuk Bisnis UMKM — Panduan Lengkap Penggunaan</p>
+<h1>📋 NotionKit UMKM — Isi Lengkap</h1>
+<p class="subtitle">20 Template Notion untuk Bisnis UMKM — Struktur Database, Formula, View, dan Cara Penggunaan</p>
 
 <div class="toc">
 <h2>📑 Daftar Isi</h2>
 <ol>
-<li><a href="#intro">Pengantar — Apa itu Notion?</a></li>
-<li><a href="#setup">Cara Setup & Duplicate Template</a></li>
-<li><a href="#t1">Template 1–5: Operasional Bisnis</a></li>
-<li><a href="#t2">Template 6–10: Keuangan & Penjualan</a></li>
-<li><a href="#t3">Template 11–15: Marketing & Konten</a></li>
-<li><a href="#t4">Template 16–20: Perencanaan & Strategi</a></li>
-<li><a href="#bonus">Bonus: Video Tutorial & Tips</a></li>
-<li><a href="#faq">FAQ</a></li>
+<li><a href="#t1">📦 Inventory Tracker</a></li>
+<li><a href="#t2">💰 Keuangan Harian</a></li>
+<li><a href="#t3">👥 CRM Pelanggan</a></li>
+<li><a href="#t4">📱 Social Media Planner</a></li>
+<li><a href="#t5">📊 Dashboard Penjualan</a></li>
+<li><a href="#t6">🗓️ Kalender Produksi</a></li>
+<li><a href="#t7">🧾 Invoice Generator</a></li>
+<li><a href="#t8">🏷️ Katalog Produk</a></li>
+<li><a href="#t9">🏪 Toko Online Manager</a></li>
+<li><a href="#t10">🤝 Supplier Database</a></li>
+<li><a href="#t11">📣 Marketing Campaign</a></li>
+<li><a href="#t12">⭐ Review & Feedback</a></li>
+<li><a href="#t13">💬 Customer FAQ</a></li>
+<li><a href="#t14">🎯 Goal Tracker</a></li>
+<li><a href="#t15">📅 Weekly Planner</a></li>
+<li><a href="#t16">💡 Business Model Canvas</a></li>
+<li><a href="#t17">🎯 SWOT Analysis</a></li>
+<li><a href="#t18">🧾 Expense Tracker</a></li>
+<li><a href="#t19">📋 Todo & Task Manager</a></li>
+<li><a href="#t20">📖 Catatan Bisnis Harian</a></li>
+<li><a href="#bonus">🎁 Bonus: Video Tutorial</a></li>
 </ol>
 </div>
 
-<h2 id="intro">1. Pengantar — Apa itu Notion?</h2>
-<p>Notion adalah aplikasi <strong>all-in-one workspace</strong> yang menggabungkan fitur notes, database, spreadsheet, calendar, dan project management dalam satu tempat. Notion <strong>gratis</strong> untuk penggunaan personal dengan fitur yang sangat lengkap.</p>
+<!-- TEMPLATE 1 -->
+<div class="template-card" id="t1">
+<span class="category-tag">TEMPLATE 1</span>
+<h3>📦 Inventory Tracker</h3>
+<p>Kelola stok barang masuk dan keluar secara real-time dengan alert otomatis.</p>
 
-<p><strong>Kenapa Notion cocok untuk UMKM?</strong></p>
+<h4>📐 Struktur Database</h4>
+<p><strong>Nama Database:</strong> <code>📦 Inventory</code></p>
+
+<table>
+<tr><th>Nama Kolom</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Nama Produk</td><td>Title</td><td>Nama barang</td></tr>
+<tr><td>Kategori</td><td>Select</td><td>Makanan, Minuman, Bahan Baku, Packaging, Lainnya</td></tr>
+<tr><td>Foto</td><td>Files & Media</td><td>Foto produk</td></tr>
+<tr><td>Stok Tersedia</td><td>Number</td><td>Jumlah stok saat ini</td></tr>
+<tr><td>Stok Minimum</td><td>Number</td><td>Batas minimum (untuk alert)</td></tr>
+<tr><td>Satuan</td><td>Select</td><td>pcs, kg, liter, box, pack</td></tr>
+<tr><td>Harga Beli</td><td>Price</td><td>Harga beli per satuan (Rp)</td></tr>
+<tr><td>Harga Jual</td><td>Price</td><td>Harga jual per satuan (Rp)</td></tr>
+<tr><td>Total Nilai</td><td>Formula</td><td><code>prop("Stok Tersedia") * prop("Harga Beli")</code></td></tr>
+<tr><td>Status Stok</td><td>Formula</td><td><code>if(prop("Stok Tersedia") &lt;= prop("Stok Minimum"), "⚠️ Stok Rendah", if(prop("Stok Tersedia") == 0, "❌ Habis", "✅ Aman"))</code></td></tr>
+<tr><td>Supplier</td><td>Relation</td><td>Hubungkan ke database Supplier</td></tr>
+<tr><td>Catatan</td><td>Text</td><td>Catatan tambahan</td></tr>
+<tr><td>Terakhir Update</td><td>Last edited time</td><td>Otomatis</td></tr>
+</table>
+
+<h4>👁️ View yang Tersedia</h4>
+<div class="view-list">
 <ul>
-<li>✅ <strong>Gratis</strong> — Tidak perlu bayar bulanan</li>
-<li>✅ <strong>All-in-one</strong> — Spreadsheet + database + notes + calendar dalam satu tool</li>
-<li>✅ <strong>Akses mana saja</strong> — HP, tablet, laptop. Online & offline</li>
-<li>✅ <strong>Mudah di-customize</strong> — Drag & drop, tidak perlu coding</li>
-<li>✅ <strong>Template siap pakai</strong> — Duplikasi template kami, langsung pakai</li>
-</ul>
-
-<div class="tip">
-💡 <strong>Tip:</strong> Buat akun Notion di <a href="https://notion.so">notion.so</a> menggunakan email atau akun Google Anda. Gratis selamanya.
-</div>
-
-<h2 id="setup">2. Cara Setup & Duplicate Template</h2>
-
-<div class="step">
-<div class="step-num">1</div>
-<p>Buka link template yang Anda dapatkan via email/WhatsApp</p>
-</div>
-<div class="step">
-<div class="step-num">2</div>
-<p>Di pojok kanan atas halaman template, klik tombol <strong>"Duplicate"</strong></p>
-</div>
-<div class="step">
-<div class="step-num">3</div>
-<p>Pilih workspace Notion Anda (atau buat workspace baru)</p>
-</div>
-<div class="step">
-<div class="step-num">4</div>
-<p>Tunggu beberapa detik — template akan muncul di workspace Anda</p>
-</div>
-<div class="step">
-<div class="step-num">5</div>
-<p>Klik template untuk mulai edit. Ubah nama, isi data, sesuaikan dengan bisnis Anda</p>
-</div>
-
-<div class="warning">
-⚠️ <strong>Penting:</strong> Jangan edit template asli. Selalu duplicate dulu ke workspace Anda sendiri.
-</div>
-
-<h2 id="t1">3. Template 1–5: Operasional Bisnis</h2>
-
-<div class="template-card">
-<h3>📦 Template 1: Inventory Tracker</h3>
-<p>Kelola stok barang masuk dan keluar secara real-time.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Database produk dengan foto, harga beli, harga jual</li>
-<li>Tracking stok masuk & keluar per tanggal</li>
-<li>Alert stok minimum (otomatis highlight saat stok rendah)</li>
-<li>Kategori produk (makanan, minuman, dll)</li>
-<li>Riwayat transaksi stok</li>
-<li>Total nilai inventory (otomatis terhitung)</li>
-</ul>
-<p><strong>Cara pakai:</strong> Masukkan daftar produk Anda. Setiap ada barang masuk/keluar, input di tabel transaksi. Stok akan otomatis terupdate.</p>
-</div>
-
-<div class="template-card">
-<h3>🗓️ Template 2: Kalender Produksi</h3>
-<p>Jadwal produksi dan tracking order untuk bisnis manufaktur/rumahan.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Kalender visual dengan jadwal produksi</li>
-<li>Tracking order: pending, proses, selesai</li>
-<li>Deadline reminder</li>
-<li>Catatan bahan baku yang dibutuhkan</li>
-<li>Status produksi per item</li>
+<li><strong>Semua Produk</strong> — Tabel view, sort by Nama</li>
+<li><strong>Stok Rendah</strong> — Filter: Status Stok contains "⚠️" atau "❌"</li>
+<li><strong>Per Kategori</strong> — Group by Kategori</li>
+<li><strong>Gallery</strong> — Card view dengan foto</li>
 </ul>
 </div>
 
-<div class="template-card">
-<h3>🤝 Template 3: Supplier Database</h3>
-<p>Database supplier dengan informasi lengkap dan riwayat order.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Kontak supplier (nama, WA, alamat)</li>
-<li>Daftar produk yang disupply</li>
-<li>Harga terbandingkan antar supplier</li>
-<li>Riwayat order per supplier</li>
-<li>Rating & catatan kualitas</li>
-</ul>
+<h4>📖 Cara Penggunaan</h4>
+<div class="step"><div class="step-num">1</div><p>Klik "+" di database Inventory. Isi semua kolom. Upload foto produk.</p></div>
+<div class="step"><div class="step-num">2</div><p><strong>Stok Masuk:</strong> Klik produk → Update "Stok Tersedia" (tambah jumlah masuk)</p></div>
+<div class="step"><div class="step-num">3</div><p><strong>Stok Keluar:</strong> Setiap ada penjualan, kurangi "Stok Tersedia"</p></div>
+<div class="step"><div class="step-num">4</div><p><strong>Cek Stok Rendah:</strong> Buka view "Stok Rendah" — produk di bawah minimum akan muncul</p></div>
 </div>
 
-<div class="template-card">
-<h3>📋 Template 4: Todo & Task Manager</h3>
-<p>Manajemen tugas harian dengan prioritas dan deadline.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Task list dengan checkbox</li>
-<li>Prioritas: tinggi, sedang, rendah</li>
-<li>Deadline per task</li>
-<li>Assignee (untuk tim)</li>
-<li>Progress tracking: to-do, in-progress, done</li>
-</ul>
-</div>
-
-<div class="template-card">
-<h3>📅 Template 5: Weekly Planner</h3>
-<p>Perencanan mingguan dengan habit tracker dan refleksi.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Planning per hari dalam seminggu</li>
-<li>Habit tracker (kebiasaan yang ingin dibangun)</li>
-<li>Refleksi mingguan: apa yang berhasil, apa yang perlu diperbaiki</li>
-<li>Goal mingguan</li>
-<li>Catatan penting</li>
-</ul>
-</div>
-
-<h2 id="t2">4. Template 6–10: Keuangan & Penjualan</h2>
-
-<div class="template-card">
-<h3>💰 Template 6: Keuangan Harian</h3>
+<!-- TEMPLATE 2 -->
+<div class="template-card" id="t2">
+<span class="category-tag">TATEGORI 2</span>
+<h3>💰 Keuangan Harian</h3>
 <p>Catat pemasukan dan pengeluaran harian dengan laporan otomatis.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Input pemasukan per tanggal, kategori, jumlah</li>
-<li>Input pengeluaran per tanggal, kategori, jumlah</li>
-<li>Laporan harian, mingguan, bulanan (otomatis)</li>
-<li>Kategori: bahan baku, operasional, gaji, marketing, dll</li>
-<li>Total laba rugi otomatis</li>
-<li>Grafik tren keuangan</li>
-</ul>
+
+<h4>📐 Database Transaksi</h4>
+<table>
+<tr><th>Nama Kolom</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Tanggal</td><td>Date</td><td>Tanggal transaksi</td></tr>
+<tr><td>Tipe</td><td>Select</td><td>Pemasukan, Pengeluaran</td></tr>
+<tr><td>Kategori</td><td>Select</td><td>Lihat daftar di bawah</td></tr>
+<tr><td>Jumlah</td><td>Price</td><td>Jumlah uang (Rp)</td></tr>
+<tr><td>Keterangan</td><td>Text</td><td>Deskripsi transaksi</td></tr>
+<tr><td>Metode Bayar</td><td>Select</td><td>Cash, Transfer, E-Wallet</td></tr>
+<tr><td>Bukti</td><td>Files & Media</td><td>Foto/struk (opsional)</td></tr>
+<tr><td>Bulan</td><td>Formula</td><td><code>formatDate(prop("Tanggal"), "MMMM YYYY")</code></td></tr>
+</table>
+
+<p><strong>Kategori Pemasukan:</strong> Penjualan Produk, Penjualan Jasa, Online Sales, Lainnya</p>
+<p><strong>Kategori Pengeluaran:</strong> Bahan Baku, Gaji Karyawan, Operasional, Marketing, Packaging, Ongkos Kirim, Peralatan, Lainnya</p>
+
+<h4>📐 Database Laporan Bulanan</h4>
+<table>
+<tr><th>Nama Kolom</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Bulan</td><td>Title</td><td>Januari 2026, Februari 2026, dll</td></tr>
+<tr><td>Total Pemasukan</td><td>Rollup</td><td>Sum dari Transaksi (filter: Pemasukan)</td></tr>
+<tr><td>Total Pengeluaran</td><td>Rollup</td><td>Sum dari Transaksi (filter: Pengeluaran)</td></tr>
+<tr><td>Laba/Rugi</td><td>Formula</td><td><code>prop("Total Pemasukan") - prop("Total Pengeluaran")</code></td></tr>
+<tr><td>Margin</td><td>Formula</td><td><code>if(prop("Total Pemasukan") == 0, 0, round((prop("Laba/Rugi") / prop("Total Pemasukan")) * 100, 2))</code></td></tr>
+<tr><td>Status</td><td>Formula</td><td><code>if(prop("Laba/Rugi") &gt; 0, "✅ Untung", if(prop("Laba/Rugi") == 0, "➖ Impas", "❌ Rugi"))</code></td></tr>
+</table>
+
+<h4>📖 Cara Penggunaan</h4>
+<div class="step"><div class="step-num">1</div><p>Setiap ada pemasukan/pengeluaran, input di database Transaksi</p></div>
+<div class="step"><div class="step-num">2</div><p>Buka database Laporan Bulanan — total terhitung otomatis</p></div>
+<div class="step"><div class="step-num">3</div><p>Setiap Jumat, cek total minggu ini dan bandingkan dengan minggu sebelumnya</p></div>
+
 <div class="tip">💡 <strong>Tip:</strong> Catat setiap transaksi di hari yang sama. Jangan ditumpuk — nanti lupa!</div>
 </div>
 
-<div class="template-card">
-<h3>📊 Template 7: Dashboard Penjualan</h3>
-<p>Dashboard visual dengan grafik penjualan dan top produk.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Grafik penjualan harian/mingguan/bulanan</li>
-<li>Top 10 produk terlaris</li>
-<li>Target vs realisasi penjualan</li>
-<li>Tren penjualan (naik/turun)</li>
-<li>Total revenue otomatis</li>
-</ul>
+<!-- TEMPLATE 3 -->
+<div class="template-card" id="t3">
+<span class="category-tag">TEMPLATE 3</span>
+<h3>👥 CRM Pelanggan</h3>
+<p>Database customer dengan riwayat transaksi dan follow-up otomatis.</p>
+
+<h4>📐 Struktur Database</h4>
+<table>
+<tr><th>Nama Kolom</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Nama</td><td>Title</td><td>Nama lengkap customer</td></tr>
+<tr><td>WhatsApp</td><td>Phone</td><td>Nomor WA (+62...)</td></tr>
+<tr><td>Email</td><td>Email</td><td>Alamat email</td></tr>
+<tr><td>Alamat</td><td>Text</td><td>Alamat lengkap</td></tr>
+<tr><td>Tipe</td><td>Select</td><td>VIP, Regular, Baru</td></tr>
+<tr><td>Total Belanja</td><td>Price</td><td>Akumulasi total belanja (Rp)</td></tr>
+<tr><td>Jumlah Order</td><td>Number</td><td>Berapa kali order</td></tr>
+<tr><td>Terakhir Order</td><td>Date</td><td>Tanggal order terakhir</td></tr>
+<tr><td>Hari Sejak Order</td><td>Formula</td><td><code>dateBetween(now(), prop("Terakhir Order"), "days")</code></td></tr>
+<tr><td>Status Follow-up</td><td>Formula</td><td><code>if(prop("Hari Sejak Order") &gt; 30, "⚠️ Perlu Follow-up", if(prop("Hari Sejak Order") &gt; 14, "💬 Cek Kabar", "✅ Aktif"))</code></td></tr>
+<tr><td>Catatan</td><td>Text</td><td>Preferensi, catatan khusus</td></tr>
+<tr><td>Tags</td><td>Multi-select</td><td>Suka Diskon, Repeat Order, Referral</td></tr>
+</table>
+
+<h4>📖 Cara Penggunaan</h4>
+<div class="step"><div class="step-num">1</div><p>Input customer baru setelah pertama kali order</p></div>
+<div class="step"><div class="step-num">2</div><p>Setelah order: tambah Jumlah Order (+1), update Total Belanja, update Terakhir Order</p></div>
+<div class="step"><div class="step-num">3</div><p>Buka view "Perlu Follow-up" (filter: Hari Sejak Order &gt; 30) → kirim WA</p></div>
+<div class="step"><div class="step-num">4</div><p>Customer dengan Total Belanja &gt; Rp 500.000 → ubah Tipe ke "VIP"</p></div>
 </div>
 
-<div class="template-card">
-<h3>🧾 Template 8: Invoice Generator</h3>
-<p>Template invoice profesional yang siap cetak ke PDF.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Format invoice profesional</li>
-<li>Auto-calculation: subtotal, pajak, total</li>
-<li>Data perusahaan & customer</li>
-<li>Daftar item dengan qty dan harga</li>
-<li>Status: unpaid, paid, overdue</li>
-<li>Export ke PDF</li>
-</ul>
+<!-- TEMPLATE 4 -->
+<div class="template-card" id="t4">
+<span class="category-tag">TEMPLATE 4</span>
+<h3>📱 Social Media Planner</h3>
+<p>Content calendar untuk semua platform social media.</p>
+
+<h4>📐 Struktur Database</h4>
+<table>
+<tr><th>Nama Kolom</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Tanggal Post</td><td>Date</td><td>Kapan konten di-post</td></tr>
+<tr><td>Platform</td><td>Select</td><td>Instagram, TikTok, Twitter, LinkedIn, Facebook</td></tr>
+<tr><td>Format</td><td>Select</td><td>Carousel, Reels, Single Image, Story, Text, Video</td></tr>
+<tr><td>Konten</td><td>Text</td><td>Caption / isi konten</td></tr>
+<tr><td>Hashtags</td><td>Text</td><td>#hashtag yang akan digunakan</td></tr>
+<tr><td>Visual</td><td>Files & Media</td><td>Gambar/video konten</td></tr>
+<tr><td>Status</td><td>Select</td><td>Ide, Draft, Scheduled, Published</td></tr>
+<tr><td>CTA</td><td>Text</td><td>Call to action</td></tr>
+<tr><td>Engagement</td><td>Number</td><td>Like (diisi setelah post)</td></tr>
+<tr><td>Comments</td><td>Number</td><td>Jumlah komentar</td></tr>
+<tr><td>Shares</td><td>Number</td><td>Jumlah share/save</td></tr>
+<tr><td>Link</td><td>URL</td><td>Link post yang sudah publish</td></tr>
+</table>
+
+<h4>📖 Cara Penggunaan</h4>
+<div class="step"><div class="step-num">1</div><p><strong>Planning Mingguan (Senin):</strong> Buat 7-14 entry konten untuk seminggu</p></div>
+<div class="step"><div class="step-num">2</div><p><strong>Drafting (H-2):</strong> Ubah status ke "Draft", tulis caption, upload visual</p></div>
+<div class="step"><div class="step-num">3</div><p><strong>Scheduling (H-1):</strong> Ubah status ke "Scheduled", tambahkan hashtags</p></div>
+<div class="step"><div class="step-num">4</div><p><strong>After Publishing:</strong> Ubah status ke "Published", isi engagement, tambahkan link</p></div>
 </div>
 
-<div class="template-card">
-<h3>🏷️ Template 9: Katalog Produk</h3>
-<p>Katalog produk digital dengan foto, harga, dan deskripsi.</p>
-<p><strong>Fitur:</strong></p>
+<!-- TEMPLATE 5 -->
+<div class="template-card" id="t5">
+<span class="category-tag">TEMPLATE 5</span>
+<h3>📊 Dashboard Penjualan</h3>
+<p>Tracking penjualan dengan berbagai view analitik.</p>
+
+<h4>📐 Struktur Database</h4>
+<table>
+<tr><th>Nama Kolom</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Tanggal</td><td>Date</td><td>Tanggal penjualan</td></tr>
+<tr><td>Produk</td><td>Relation</td><td>Hubungkan ke database Inventory</td></tr>
+<tr><td>Jumlah</td><td>Number</td><td>Qty terjual</td></tr>
+<tr><td>Harga Satuan</td><td>Price</td><td>Harga per unit (Rp)</td></tr>
+<tr><td>Total</td><td>Formula</td><td><code>prop("Jumlah") * prop("Harga Satuan")</code></td></tr>
+<tr><td>Customer</td><td>Relation</td><td>Hubungkan ke database Customers</td></tr>
+<tr><td>Channel</td><td>Select</td><td>Offline, Shopee, Tokopedia, WhatsApp, Instagram</td></tr>
+<tr><td>Status</td><td>Select</td><td>Lunas, DP, Belum Bayar</td></tr>
+</table>
+
+<h4>👁️ View yang Tersedia</h4>
+<div class="view-list">
 <ul>
-<li>Database produk dengan gambar</li>
-<li>Harga, deskripsi, kategori</li>
-<li>Status: available, pre-order, sold out</li>
-<li>Link ke marketplace (Shopee, Tokopedia)</li>
-<li>Stok tersisa</li>
+<li><strong>Penjualan Hari Ini</strong> — Filter: Tanggal = Today. Sum Total di footer.</li>
+<li><strong>Penjualan Minggu Ini</strong> — Filter: Tanggal = This Week. Group by Tanggal.</li>
+<li><strong>Top Produk</strong> — Group by Produk. Sum Jumlah. Sort descending.</li>
+<li><strong>Per Channel</strong> — Group by Channel. Sum Total.</li>
 </ul>
 </div>
-
-<div class="template-card">
-<h3>🏪 Template 10: Toko Online Manager</h3>
-<p>Kelola order dari Shopee, Tokopedia, dan marketplace lain dari satu dashboard.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Tracking order per marketplace</li>
-<li>Status: diproses, dikirim, selesai, refund</li>
-<li>Data customer & alamat</li>
-<li>Nomor resi</li>
-<li>Total penjualan per platform</li>
-</ul>
 </div>
 
-<h2 id="t3">5. Template 11–15: Marketing & Konten</h2>
+<!-- TEMPLATE 6 -->
+<div class="template-card" id="t6">
+<span class="category-tag">TEMPLATE 6</span>
+<h3>🗓️ Kalender Produksi</h3>
+<p>Jadwal produksi dan tracking order dengan deadline alert.</p>
 
-<div class="template-card">
-<h3>📱 Template 11: Social Media Planner</h3>
-<p>Content calendar untuk Instagram, TikTok, Facebook, dan Twitter.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Kalender konten per minggu/bulan</li>
-<li>Platform: IG, TikTok, FB, Twitter</li>
-<li>Status konten: ide, draft, scheduled, published</li>
-<li>Caption & hashtag</li>
-<li>Ide konten per hari</li>
-<li>Analytics: engagement per post</li>
-</ul>
+<h4>📐 Struktur Database</h4>
+<table>
+<tr><th>Nama Kolom</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Nama Order</td><td>Title</td><td>Deskripsi order</td></tr>
+<tr><td>Produk</td><td>Relation</td><td>Hubungkan ke Inventory</td></tr>
+<tr><td>Qty</td><td>Number</td><td>Jumlah yang diproduksi</td></tr>
+<tr><td>Tanggal Mulai</td><td>Date</td><td>Mulai produksi</td></tr>
+<tr><td>Deadline</td><td>Date</td><td>Target selesai</td></tr>
+<tr><td>Sisa Hari</td><td>Formula</td><td><code>dateBetween(prop("Deadline"), now(), "days")</code></td></tr>
+<tr><td>Status</td><td>Select</td><td>Antri, Proses, Quality Check, Selesai</td></tr>
+<tr><td>Progress</td><td>Select</td><td>0%, 25%, 50%, 75%, 100%</td></tr>
+<tr><td>PIC</td><td>Select</td><td>Penanggung jawab</td></tr>
+<tr><td>Bahan Baku</td><td>Multi-select</td><td>Daftar bahan yang dibutuhkan</td></tr>
+</table>
+
+<div class="tip">💡 <strong>View "Deadline Dekat":</strong> Filter Sisa Hari &lt; 3. Prioritaskan order ini!</div>
 </div>
 
-<div class="template-card">
-<h3>📣 Template 12: Marketing Campaign</h3>
-<p>Rencana kampanye marketing dengan budget dan ROI tracking.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Nama kampanye & tujuan</li>
-<li>Channel: IG Ads, FB Ads, Google Ads, dll</li>
-<li>Budget & actual spend</li>
-<li>ROI tracking</li>
-<li>Timeline kampanye</li>
-<li>Hasil & evaluasi</li>
-</ul>
+<!-- TEMPLATE 7 -->
+<div class="template-card" id="t7">
+<span class="category-tag">TEMPLATE 7</span>
+<h3>🧾 Invoice Generator</h3>
+<p>Template invoice profesional dengan auto-calculation.</p>
+
+<h4>📐 Database Invoices</h4>
+<table>
+<tr><th>Nama Kolom</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>No. Invoice</td><td>Title</td><td>INV-001, INV-002, dll</td></tr>
+<tr><td>Tanggal</td><td>Date</td><td>Tanggal invoice</td></tr>
+<tr><td>Customer</td><td>Relation</td><td>Hubungkan ke Customers</td></tr>
+<tr><td>Items</td><td>Relation</td><td>Hubungkan ke Invoice Items</td></tr>
+<tr><td>Subtotal</td><td>Rollup</td><td>Sum dari Items → Total</td></tr>
+<tr><td>Diskon</td><td>Price</td><td>Jumlah diskon (Rp)</td></tr>
+<tr><td>Pajak</td><td>Formula</td><td><code>prop("Subtotal") * 0.11</code> (PPN 11%)</td></tr>
+<tr><td>Total</td><td>Formula</td><td><code>prop("Subtotal") - prop("Diskon") + prop("Pajak")</code></td></tr>
+<tr><td>Status</td><td>Select</td><td>Draft, Sent, Paid, Overdue</td></tr>
+<tr><td>Jatuh Tempo</td><td>Date</td><td>Tanggal jatuh tempo</td></tr>
+</table>
+
+<h4>📐 Database Invoice Items</h4>
+<table>
+<tr><th>Nama Kolom</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Item</td><td>Title</td><td>Nama item</td></tr>
+<tr><td>Invoice</td><td>Relation</td><td>Hubungkan ke Invoices</td></tr>
+<tr><td>Qty</td><td>Number</td><td>Jumlah</td></tr>
+<tr><td>Harga</td><td>Price</td><td>Harga satuan</td></tr>
+<tr><td>Total</td><td>Formula</td><td><code>prop("Qty") * prop("Harga")</code></td></tr>
+</table>
+
+<h4>📖 Cara Membuat Invoice</h4>
+<div class="step"><div class="step-num">1</div><p>Buat entry baru di Invoices. Isi No. Invoice, Customer, Tanggal, Jatuh Tempo.</p></div>
+<div class="step"><div class="step-num">2</div><p>Di Invoice Items, buat entry per item. Hubungkan ke Invoice. Subtotal otomatis terhitung.</p></div>
+<div class="step"><div class="step-num">3</div><p>Ubah status ke "Sent". Export ke PDF (klik "..." → Export → PDF).</p></div>
+<div class="step"><div class="step-num">4</div><p>Setelah customer bayar, ubah status ke "Paid". Upload bukti bayar.</p></div>
 </div>
 
-<div class="template-card">
-<h3>⭐ Template 13: Review & Feedback</h3>
+<!-- TEMPLATE 8-20 SUMMARY -->
+<div class="template-card" id="t8">
+<span class="category-tag">TEMPLATE 8</span>
+<h3>🏷️ Katalog Produk</h3>
+<p>Katalog produk digital dengan foto, harga, dan link marketplace.</p>
+<table>
+<tr><th>Kolom Kunci</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Nama Produk, Kategori, Foto, Deskripsi</td><td>—</td><td>Info dasar produk</td></tr>
+<tr><td>Harga, Diskon</td><td>Price/Number</td><td>Harga jual & persentase diskon</td></tr>
+<tr><td>Harga Setelah Diskon</td><td>Formula</td><td><code>if(prop("Diskon") &gt; 0, prop("Harga") * (1 - prop("Diskon") / 100), prop("Harga"))</code></td></tr>
+<tr><td>Status</td><td>Select</td><td>Available, Pre-Order, Sold Out</td></tr>
+<tr><td>Link Shopee, Link Tokopedia</td><td>URL</td><td>Link produk di marketplace</td></tr>
+</table>
+</div>
+
+<div class="template-card" id="t9">
+<span class="category-tag">TEMPLATE 9</span>
+<h3>🏪 Toko Online Manager</h3>
+<p>Kelola order dari semua marketplace dari satu dashboard.</p>
+<table>
+<tr><th>Kolom Kunci</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>No. Order, Tanggal, Customer</td><td>—</td><td>Info order</td></tr>
+<tr><td>Platform</td><td>Select</td><td>Shopee, Tokopedia, Bukalakak, WhatsApp, Instagram</td></tr>
+<tr><td>Produk, Total, Ongkir</td><td>—</td><td>Detail order</td></tr>
+<tr><td>Grand Total</td><td>Formula</td><td><code>prop("Total") + prop("Ongkir")</code></td></tr>
+<tr><td>Status</td><td>Select</td><td>Baru, Diproses, Dikirim, Selesai, Refund</td></tr>
+<tr><td>No. Resi, Tanggal Kirim</td><td>—</td><td>Info pengiriman</td></tr>
+</table>
+</div>
+
+<div class="template-card" id="t10">
+<span class="category-tag">TEMPLATE 10</span>
+<h3>🤝 Supplier Database</h3>
+<p>Database supplier dengan rating dan riwayat order.</p>
+<table>
+<tr><th>Kolom Kunci</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Nama Supplier, Kontak Person, WhatsApp, Email, Alamat</td><td>—</td><td>Info kontak</td></tr>
+<tr><td>Kategori</td><td>Multi-select</td><td>Bahan Baku, Packaging, Peralatan, Jasa</td></tr>
+<tr><td>Produk, Harga Rata-rata</td><td>—</td><td>Barang yang disupply</td></tr>
+<tr><td>Rating</td><td>Select</td><td>⭐ s.d. ⭐⭐⭐⭐⭐</td></tr>
+<tr><td>Riwayat Order</td><td>Relation</td><td>Hubungkan ke Orders</td></tr>
+</table>
+</div>
+
+<div class="template-card" id="t11">
+<span class="category-tag">TEMPLATE 11</span>
+<h3>📣 Marketing Campaign</h3>
+<p>Rencana kampanye dengan budget dan ROI tracking.</p>
+<table>
+<tr><th>Kolom Kunci</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Nama Campaign, Tujuan, Platform</td><td>—</td><td>Info kampanye</td></tr>
+<tr><td>Tanggal Mulai, Tanggal Selesai</td><td>Date</td><td>Periode kampanye</td></tr>
+<tr><td>Budget, Actual Spend</td><td>Price</td><td>Budget vs pengeluaran aktual</td></tr>
+<tr><td>Hasil Leads, Hasil Sales, Revenue</td><td>—</td><td>Outcome kampanye</td></tr>
+<tr><td>ROI</td><td>Formula</td><td><code>if(prop("Actual Spend") == 0, 0, round(((prop("Revenue") - prop("Actual Spend")) / prop("Actual Spend")) * 100, 2))</code></td></tr>
+</table>
+</div>
+
+<div class="template-card" id="t12">
+<span class="category-tag">TEMPLATE 12</span>
+<h3>⭐ Review & Feedback</h3>
 <p>Kumpulkan dan kelola testimoni customer.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Nama customer & foto</li>
-<li>Rating (1-5 bintang)</li>
-<li>Testimoni tertulis</li>
-<li>Produk yang dibeli</li>
-<li>Tanggal</li>
-<li>Status: published, draft</li>
-</ul>
-<div class="tip">💡 <strong>Tip:</strong> Minta testimoni setelah order selesai. Kirim link Google Form sederhana ke customer.</div>
+<table>
+<tr><th>Kolom Kunci</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Customer, Produk</td><td>Relation</td><td>Hubungkan ke database terkait</td></tr>
+<tr><td>Rating</td><td>Select</td><td>1, 2, 3, 4, 5</td></tr>
+<tr><td>Review, Tanggal, Platform</td><td>—</td><td>Isi testimoni</td></tr>
+<tr><td>Status</td><td>Select</td><td>Published, Draft, Archived</td></tr>
+</table>
 </div>
 
-<div class="template-card">
-<h3>💬 Template 14: Customer FAQ</h3>
+<div class="template-card" id="t13">
+<span class="category-tag">TEMPLATE 13</span>
+<h3>💬 Customer FAQ</h3>
 <p>Database pertanyaan umum dan jawabannya.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Pertanyaan & jawaban</li>
-<li>Kategori: pengiriman, pembayaran, produk, dll</li>
-<li>Frekuensi pertanyaan (seberapa sering ditanya)</li>
-<li>Link ke informasi terkait</li>
-</ul>
+<table>
+<tr><th>Kolom Kunci</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Pertanyaan, Jawaban</td><td>Title/Text</td><td>Q&A</td></tr>
+<tr><td>Kategori</td><td>Select</td><td>Pengiriman, Pembayaran, Produk, Garansi, Umum</td></tr>
+<tr><td>Frekuensi</td><td>Number</td><td>Berapa kali ditanya (untuk sorting)</td></tr>
+</table>
 </div>
 
-<div class="template-card">
-<h3>📈 Template 15: Goal Tracker</h3>
-<p>Target bisnis bulanan dengan progress bar.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Target penjualan bulanan</li>
-<li>Target follower/engagement</li>
-<li>Target produk baru</li>
-<li>Progress bar visual</li>
-<li>Refleksi: apa yang berhasil, apa yang perlu diperbaiki</li>
-</ul>
+<div class="template-card" id="t14">
+<span class="category-tag">TEMPLATE 14</span>
+<h3>🎯 Goal Tracker</h3>
+<p>Target bisnis dengan progress bar visual.</p>
+<table>
+<tr><th>Kolom Kunci</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Goal, Kategori</td><td>—</td><td>Deskripsi target</td></tr>
+<tr><td>Target, Current</td><td>Number</td><td>Angka target & pencapaian</td></tr>
+<tr><td>Persentase</td><td>Formula</td><td><code>if(prop("Target") == 0, 0, round((prop("Current") / prop("Target")) * 100, 1))</code></td></tr>
+<tr><td>Status</td><td>Formula</td><td><code>if(prop("Persentase") &gt;= 100, "✅ Tercapai", if(prop("Persentase") &gt;= 75, "🟢 On Track", if(prop("Persentase") &gt;= 50, "🟡 Perlu Perhatian", "🔴 Terlambat"))</code></td></tr>
+</table>
 </div>
 
-<h2 id="t4">6. Template 16–20: Perencanaan & Strategi</h2>
-
-<div class="template-card">
-<h3>💡 Template 16: Business Model Canvas</h3>
-<p>Rencana bisnis 1 halaman ala startup.</p>
-<p><strong>9 Komponen BMC:</strong></p>
-<ul>
-<li>Customer Segments — Siapa target customer Anda?</li>
-<li>Value Propositions — Apa nilai unik produk Anda?</li>
-<li>Channels — Bagaimana produk sampai ke customer?</li>
-<li>Customer Relationships — Bagaimana hubungan dengan customer?</li>
-<li>Revenue Streams — Dari mana uang masuk?</li>
-<li>Key Resources — Apa resources utama?</li>
-<li>Key Activities — Apa aktivitas utama?</li>
-<li>Key Partners — Siapa partner strategis?</li>
-<li>Cost Structure — Apa biaya utama?</li>
-</ul>
+<div class="template-card" id="t15">
+<span class="category-tag">TEMPLATE 15</span>
+<h3>📅 Weekly Planner</h3>
+<p>Perencanaan mingguan dengan habit tracker.</p>
+<p><strong>Kolom:</strong> Minggu (Title), Senin–Minggu (Text per hari), Goal Mingguan (Text), Refleksi (Text), Mood (Select: 😊😐😔)</p>
+<p><strong>Habit Tracker:</strong> Tabel terpisah dengan checkbox per habit per hari.</p>
 </div>
 
-<div class="template-card">
-<h3>🎯 Template 17: SWOT Analysis</h3>
+<div class="template-card" id="t16">
+<span class="category-tag">TEMPLATE 16</span>
+<h3>💡 Business Model Canvas</h3>
+<p>Rencana bisnis 1 halaman dengan 9 blok BMC.</p>
+<p><strong>9 Blok:</strong> Customer Segments, Value Propositions, Channels, Customer Relationships, Revenue Streams, Key Resources, Key Activities, Key Partners, Cost Structure</p>
+<p>Setiap blok berisi template pertanyaan panduan yang bisa diisi langsung.</p>
+</div>
+
+<div class="template-card" id="t17">
+<span class="category-tag">TEMPLATE 17</span>
+<h3>🎯 SWOT Analysis</h3>
 <p>Analisis bisnis: Strengths, Weaknesses, Opportunities, Threats.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Strengths (Kekuatan) — Apa yang bisnis Anda kuat?</li>
-<li>Weaknesses (Kelemahan) — Apa yang perlu diperbaiki?</li>
-<li>Opportunities (Peluang) — Peluang apa yang bisa dimanfaatkan?</li>
-<li>Threats (Ancaman) — Ancaman dari kompetitor/lingkungan?</li>
-<li>Action plan berdasarkan analisis SWOT</li>
-</ul>
+<p><strong>Struktur:</strong> 4 quadrant (S, W, O, T) + Action Plan table dengan kolom: Strategi, Tindakan, Timeline</p>
 </div>
 
-<div class="template-card">
-<h3>👥 Template 18: CRM Pelanggan</h3>
-<p>Database customer dengan riwayat transaksi dan follow-up.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Nama, kontak, alamat customer</li>
-<li>Riwayat transaksi & total belanja</li>
-<li>Terakhir beli kapan</li>
-<li>Follow-up reminder</li>
-<li>Segmentasi: VIP, regular, baru</li>
-<li>Catatan khusus per customer</li>
-</ul>
+<div class="template-card" id="t18">
+<span class="category-tag">TEMPLATE 18</span>
+<h3>🧾 Expense Tracker</h3>
+<p>Tracking pengeluaran dengan budget limit per kategori.</p>
+<p><strong>Database Expenses:</strong> Tanggal, Kategori, Jumlah, Keterangan, Budget Bulanan (Relation), Bukti</p>
+<p><strong>Database Budget:</strong> Kategori, Budget Bulanan, Actual (Rollup), Sisa (Formula), Status (Formula)</p>
 </div>
 
-<div class="template-card">
-<h3>📝 Template 19: Expense Tracker</h3>
-<p>Tracking pengeluaran dengan kategori dan budget limit.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Input pengeluaran per tanggal</li>
-<li>Kategori: bahan, operasional, gaji, marketing, dll</li>
-<li>Budget limit per kategori</li>
-<li>Alert saat mendekati budget limit</li>
-<li>Laporan bulanan</li>
-</ul>
+<div class="template-card" id="t19">
+<span class="category-tag">TEMPLATE 19</span>
+<h3>📋 Todo & Task Manager</h3>
+<p>Manajemen tugas dengan prioritas dan deadline alert.</p>
+<table>
+<tr><th>Kolom Kunci</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Task, Prioritas, Status</td><td>—</td><td>Info tugas</td></tr>
+<tr><td>Deadline</td><td>Date</td><td>Tanggal deadline</td></tr>
+<tr><td>Sisa Hari</td><td>Formula</td><td><code>dateBetween(prop("Deadline"), now(), "days")</code></td></tr>
+<tr><td>Urgent</td><td>Formula</td><td><code>if(prop("Sisa Hari") &lt; 0, "❌ Terlambat", if(prop("Sisa Hari") &lt;= 2, "⚠️ Mendesak", "✅ Normal"))</code></td></tr>
+<tr><td>PIC, Kategori</td><td>Select</td><td>Penanggung jawab & kategori</td></tr>
+</table>
 </div>
 
-<div class="template-card">
-<h3>📖 Template 20: Catatan Bisnis Harian</h3>
-<p>Jurnal bisnis untuk mencatat hal penting setiap hari.</p>
-<p><strong>Fitur:</strong></p>
-<ul>
-<li>Tanggal & hari</li>
-<li>3 hal yang berhasil hari ini</li>
-<li>3 hal yang perlu diperbaiki</li>
-<li>Pelajaran hari ini</li>
-<li>Prioritas besok</li>
-<li>Mood/energi (skala 1-10)</li>
-</ul>
+<div class="template-card" id="t20">
+<span class="category-tag">TEMPLATE 20</span>
+<h3>📖 Catatan Bisnis Harian</h3>
+<p>Jurnal bisnis untuk refleksi harian.</p>
+<table>
+<tr><th>Kolom Kunci</th><th>Tipe</th><th>Keterangan</th></tr>
+<tr><td>Tanggal, Hari</td><td>Date/Formula</td><td>Tanggal catatan</td></tr>
+<tr><td>3 Hal Berhasil</td><td>Text</td><td>3 hal yang berhasil hari ini</td></tr>
+<tr><td>3 Hal Perlu Diperbaiki</td><td>Text</td><td>3 hal yang perlu diperbaiki</td></tr>
+<tr><td>Pelajaran Hari Ini</td><td>Text</td><td>Insight/pembelajaran</td></tr>
+<tr><td>Prioritas Besok</td><td>Text</td><td>3 prioritas untuk besok</td></tr>
+<tr><td>Mood, Energi</td><td>Select/Number</td><td>Rating mood & energi (1-10)</td></tr>
+<tr><td>Revenue Hari Ini</td><td>Price</td><td>Pendapatan hari ini</td></tr>
+</table>
 </div>
 
-<h2 id="bonus">7. Bonus: Video Tutorial & Tips</h2>
+<!-- BONUS -->
+<div id="bonus">
+<h2>🎁 Bonus: Video Tutorial</h2>
 
 <div class="bonus-box">
-<h2>🎁 BONUS</h2>
-<p><strong>Video Tutorial: Cara Pakai Notion untuk Pemula</strong></p>
-<p>Durasi: 30 menit</p>
-<p>Materi:</p>
-<ul style="text-align:left;max-width:500px;margin:0 auto">
-<li>Dasar-dasar Notion (interface, blok, database)</li>
-<li>Cara duplicate template</li>
-<li>Cara edit & customize template</li>
-<li>Tips & trik produktivitas Notion</li>
-<li>Integrasi dengan tools lain</li>
-</ul>
+<h2>Video Tutorial Notion untuk UMKM</h2>
+<p><strong>Video 1:</strong> Dasar Notion untuk Pemula (15 menit)</p>
+<p><strong>Video 2:</strong> Cara Duplicate & Customize Template (10 menit)</p>
+<p><strong>Video 3:</strong> Notion untuk Bisnis UMKM (20 menit)</p>
+<p><strong>Video 4:</strong> Tips Produktivitas Notion (10 menit)</p>
 <p style="margin-top:16px;font-size:14px;color:var(--text-light)">Link video akan dikirim via email/WhatsApp setelah pembelian.</p>
 </div>
-
-<h3>Tips Produktivitas Notion untuk UMKM:</h3>
-<ol>
-<li><strong>Mulai dari 1 template</strong> — Jangan pakai semua sekaligus. Pilih yang paling urgent (biasanya Inventory atau Keuangan).</li>
-<li><strong>Catat setiap hari</strong> — Konsistensi kunci. 5 menit per hari lebih baik dari 1 jam per minggu.</li>
-<li><strong>Gunakan template ini sebagai dasar</strong> — Edit dan sesuaikan dengan kebutuhan bisnis Anda. Tidak ada template yang sempurna untuk semua orang.</li>
-<li><strong>Libatkan tim</strong> — Share workspace ke anggota tim. Semua bisa input data secara real-time.</li>
-<li><strong>Review mingguan</strong> — Setiap Jumat, lihat dashboard dan evaluasi. Apa yang perlu diperbaiki?</li>
-</ol>
-
-<h2 id="faq">8. FAQ</h2>
-
-<p><strong>Q: Apakah perlu bayar Notion?</strong><br>A: Tidak. Semua template ini bisa dipakai di plan gratis Notion. Fitur database, notes, dan page tersedia di plan gratis.</p>
-
-<p><strong>Q: Bisa diakses dari HP?</strong><br>A: Ya. Download aplikasi Notion di App Store atau Google Play. Data tersinkronisasi otomatis.</p>
-
-<p><strong>Q: Apakah data saya aman?</strong><br>A: Ya. Notion menggunakan enkripsi dan backup otomatis. Data Anda tidak akan hilang.</p>
-
-<p><strong>Q: Bisa di-export ke Excel/PDF?</strong><br>A: Ya. Notion support export ke CSV, PDF, dan HTML.</p>
-
-<p><strong>Q: Bagaimana kalau saya bingung cara pakainya?</strong><br>A: Tonton video tutorial bonus. Kalau masih bingung, chat kami via WhatsApp.</p>
+</div>
 
 <hr style="margin:40px 0;border:none;border-top:1px solid rgba(0,0,0,0.08)">
-
 <p style="text-align:center;font-size:13px;color:var(--text-light)">
 © 2026 NotionKit UMKM — 20 Template Notion untuk Bisnis Indonesia<br>
 Dibuat dengan ❤️ untuk pejuang UMKM
